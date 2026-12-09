@@ -1,5 +1,5 @@
 {% set name = "pyts" %}
-{% set version = "0.14.1" %}
+{% set version = "0.14.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 55df4fdcad5df6b1a2ca66572c1e851ac3e4688168bb5d665e915e10023cbfdc
+  sha256: 4deeb265ae6eed7fc02c973fd7091b13a2bd228181df3245845d7f4999ca94a2
 
 build:
   noarch: python
